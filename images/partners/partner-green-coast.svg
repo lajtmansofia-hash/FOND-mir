@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 64" role="img" aria-label="АНО Зелёный берег">
+  <rect width="160" height="64" rx="12" fill="#eef5f8"/>
+  <path d="M8 46c12-8 24-8 36 0s24 8 36 0 24-8 36 0" fill="none" stroke="#3aa0ef" stroke-width="3" stroke-linecap="round"/>
+  <path d="M8 52c12-8 24-8 36 0s24 8 36 0 24-8 36 0" fill="none" stroke="#7eb8da" stroke-width="2.5" stroke-linecap="round"/>
+  <circle cx="32" cy="24" r="10" fill="#2d5a3d"/>
+  <path d="M32 14v20M22 24h20" stroke="#fff" stroke-width="2" stroke-linecap="round" opacity=".9"/>
+  <text x="58" y="28" font-family="Arial,sans-serif" font-size="10" font-weight="700" fill="#2d5a3d">ЗЕЛЁНЫЙ</text>
+  <text x="58" y="42" font-family="Arial,sans-serif" font-size="10" font-weight="700" fill="#156b8a">БЕРЕГ</text>
+</svg>

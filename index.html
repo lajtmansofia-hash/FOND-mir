@@ -1,0 +1,774 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Благотворительный фонд помощи животным и защиты окружающей среды «Дом для всех». Системная помощь животным, экологические проекты и открытая отчётность.">
+  <title>БФ «Дом для всех» — помощь животным и природе</title>
+  <link rel="icon" href="images/logo.png" type="image/png">
+  <link rel="stylesheet" href="styles.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "NGO",
+    "name": "Благотворительный фонд «Дом для всех»",
+    "alternateName": "БФ «Дом для всех»",
+    "description": "Системная помощь животным и защита окружающей среды",
+    "url": "https://domdlyavseh.ru",
+    "logo": "https://domdlyavseh.ru/images/logo.png",
+    "sameAs": []
+  }
+  </script>
+  <script>(function(){try{var k='fond_cookie_consent';if(localStorage.getItem(k)==='1'||document.cookie.indexOf(k+'=1')!==-1)document.documentElement.classList.add('cookie-consent-given')}catch(e){}})();</script>
+</head>
+<body data-cms-page="index">
+
+  <!-- Шапка -->
+  <header class="header header--split" id="header">
+    <div class="container header__shell">
+      <div class="header__brand">
+        <a href="index.html" class="logo logo--fund" aria-label="Благотворительный фонд «Дом для всех» — на главную">
+          <span class="logo__wrap">
+            <img src="images/logo.png" alt="Логотип благотворительного фонда «Дом для всех»" class="logo__img" width="560" height="200">
+          </span>
+          <span class="logo__badge">Благотворительный<br>фонд</span>
+        </a>
+      </div>
+
+      <div class="header__bar">
+        <input type="checkbox" id="nav-toggle" class="sr-only" aria-hidden="true">
+        <label for="nav-toggle" class="nav-toggle" aria-label="Открыть меню">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 12h18M3 6h18M3 18h18"/></svg>
+        </label>
+
+        <nav class="nav header__menu-frame" aria-label="Основная навигация">
+          <div class="nav__item"><a href="index.html" class="nav__link is-active">Главная</a></div>
+          <div class="nav__item">
+            <a href="about.html" class="nav__link">О фонде <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg></a>
+            <div class="nav__dropdown">
+              <a href="about.html">История фонда</a>
+              <a href="about.html#mission">Миссия</a>
+              <a href="about.html#values">Ценности</a>
+              <a href="about.html#team">Команда</a>
+              <a href="about.html#board">Попечительский совет</a>
+            </div>
+          </div>
+          <div class="nav__item">
+            <a href="projects.html" class="nav__link">Проекты <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg></a>
+            <div class="nav__dropdown">
+              <a href="projects.html#animals">Защита животных</a>
+              <a href="projects.html#rehab">Реабилитация</a>
+              <a href="projects.html#ecology">Экологические программы</a>
+              <a href="projects.html#trees">Посадка деревьев</a>
+            </div>
+          </div>
+          <div class="nav__item">
+            <a href="donate.html" class="nav__link">Как помочь <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg></a>
+            <div class="nav__dropdown">
+              <a href="donate.html">Разовое пожертвование</a>
+              <a href="donate.html#regular">Регулярная помощь</a>
+              <a href="volunteer.html">Волонтерство</a>
+              <a href="partners.html">Партнерство</a>
+            </div>
+          </div>
+          <div class="nav__item"><a href="news.html" class="nav__link">Новости</a></div>
+          <div class="nav__item">
+            <a href="reports.html" class="nav__link">Отчёты <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg></a>
+            <div class="nav__dropdown">
+              <a href="reports.html">Финансовая прозрачность</a>
+              <a href="reports.html#spending">На что идут средства</a>
+              <a href="reports.html#docs">Документы фонда</a>
+            </div>
+          </div>
+          <div class="nav__item"><a href="faq.html" class="nav__link">FAQ</a></div>
+          <div class="nav__item">
+            <a href="contacts.html" class="nav__link">Контакты <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg></a>
+            <div class="nav__dropdown">
+              <a href="contacts.html">Контакты</a>
+              <a href="contacts.html#animal">Сообщить о животном</a>
+              <a href="contacts.html#map">Карта</a>
+            </div>
+          </div>
+        </nav>
+
+        <div class="header__toolbar">
+          <form class="header__search" role="search" aria-label="Поиск по сайту">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="M21 21l-4.35-4.35"/></svg>
+            <input type="search" placeholder="Поиск..." aria-label="Поиск">
+          </form>
+          <a href="contacts.html#animal" class="btn btn--ghost btn--sm header__btn-animal">Сообщить о животном</a>
+          <a href="donate.html" class="btn btn--primary btn--sm header__btn-help">Помощь</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- 1. Hero -->
+    <section class="hero" id="hero">
+      <div class="hero__media" aria-hidden="true">
+        <video class="hero__video" autoplay muted loop playsinline preload="auto" poster="images/news-01.jpg">
+          <source src="videos/hero-forest.mp4" type="video/mp4">
+        </video>
+        <div class="hero__video-overlay"></div>
+      </div>
+      <div class="container hero__grid">
+        <div class="hero__content">
+          <span class="eyebrow">БФ «Дом для всех»</span>
+          <h1>Помогаем животным и природе через реальные проекты и открытую благотворительность</h1>
+          <p class="hero__desc">Мы создаём систему, в которой помощь животным и охрана окружающей среды становятся организованными, прозрачными и долгосрочными.</p>
+          <div class="hero__actions">
+            <a href="donate.html" class="btn btn--primary btn--lg">Помочь фонду</a>
+            <a href="volunteer.html" class="btn btn--secondary btn--lg">Стать волонтёром</a>
+            <a href="contacts.html#animal" class="btn btn--ghost btn--lg">Сообщить о животном</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Статистика под Hero -->
+    <section class="stats" aria-label="Ключевые показатели" data-cms="stats">
+      <div class="container stats__grid">
+        <div class="stat-card">
+          <div class="stat-card__value" data-stat="animalsCount">284</div>
+          <div class="stat-card__label">Животных в базе</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-card__value" data-stat="projectsCount">18</div>
+          <div class="stat-card__label">Активных проектов</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-card__value" data-stat="volunteersCount">156</div>
+          <div class="stat-card__label">Волонтёров</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-card__value" data-stat="partnersCount">42</div>
+          <div class="stat-card__label">Партнёров</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. Наши направления -->
+    <section class="section" id="directions">
+      <div class="container">
+        <header class="section-header section-header--center">
+          <span class="eyebrow">Направления</span>
+          <h2>Чем занимается фонд</h2>
+          <p class="text-lead">Мы объединяем несколько направлений общественно полезной деятельности — от защиты животных до экологического просвещения.</p>
+        </header>
+        <div class="grid grid--3">
+          <article class="card card--direction">
+            <figure class="card__media">
+              <img src="images/direction-animals.jpg" alt="Собака и котёнок — защита животных" width="256" height="273" loading="lazy">
+            </figure>
+            <h3>Защита животных</h3>
+            <p>Ветеринарная помощь, реабилитация, поиск новых владельцев и поддержка приютов.</p>
+            <a href="projects.html#animals" class="btn btn--text">Подробнее</a>
+          </article>
+          <article class="card card--direction">
+            <figure class="card__media">
+              <img src="images/direction-ecology.jpg" alt="Посадка саженца — экологические проекты" width="256" height="273" loading="lazy">
+            </figure>
+            <h3>Экологические проекты</h3>
+            <p>Посадка деревьев, очистка территорий и развитие экологического мышления.</p>
+            <a href="projects.html#ecology" class="btn btn--text">Подробнее</a>
+          </article>
+          <article class="card card--direction">
+            <figure class="card__media">
+              <img src="images/direction-education.jpg" alt="Обучение на природе — просветительская деятельность" width="256" height="273" loading="lazy">
+            </figure>
+            <h3>Просветительская деятельность</h3>
+            <p>Образовательные программы и материалы об ответственном отношении к природе.</p>
+            <a href="projects.html#education" class="btn btn--text">Подробнее</a>
+          </article>
+          <article class="card card--direction">
+            <figure class="card__media">
+              <img src="images/direction-volunteer.jpg" alt="Команда волонтёров — волонтёрство" width="256" height="273" loading="lazy">
+            </figure>
+            <h3>Волонтёрство</h3>
+            <p>Участие в проектах, мероприятиях и программах фонда на постоянной основе.</p>
+            <a href="volunteer.html" class="btn btn--text">Подробнее</a>
+          </article>
+          <article class="card card--direction">
+            <figure class="card__media">
+              <img src="images/direction-partners.png" alt="Партнёрское соглашение — сотрудничество с бизнесом" width="256" height="273" loading="lazy">
+            </figure>
+            <h3>Партнёрские программы</h3>
+            <p>Сотрудничество с бизнесом, государственными и общественными организациями.</p>
+            <a href="partners.html" class="btn btn--text">Подробнее</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3–5. Доверие, процесс, результаты -->
+    <section class="section section--milk" id="trust">
+      <div class="container">
+        <header class="section-header section-header--center">
+          <span class="eyebrow">Доверие</span>
+          <h2>Почему нам доверяют</h2>
+          <p class="text-lead">Прозрачность, проверка обращений и открытая отчётность — основа нашей работы.</p>
+        </header>
+        <div class="grid grid--3">
+          <article class="card card--direction">
+            <figure class="card__media">
+              <img src="images/trust-01.jpg" alt="Финансовые отчёты и аналитика" width="400" height="250" loading="lazy">
+            </figure>
+            <h3>Открытая отчётность</h3>
+            <p>Публикуем финансовые и проектные отчёты для всех желающих.</p>
+            <a href="reports.html" class="btn btn--text">Финансовые отчёты</a>
+          </article>
+          <article class="card card--direction">
+            <figure class="card__media">
+              <img src="images/trust-02.jpg" alt="Совещание попечительского совета — идеи и решения" width="400" height="250" loading="lazy">
+            </figure>
+            <h3>Попечительский совет</h3>
+            <p><span class="placeholder-badge">[Информация будет дополнена после формирования Попечительского совета]</span></p>
+            <a href="about.html#board" class="btn btn--text">О совете</a>
+          </article>
+          <article class="card card--direction">
+            <figure class="card__media">
+              <img src="images/trust-03.png" alt="Рост и контроль пожертвований" width="400" height="250" loading="lazy">
+            </figure>
+            <h3>Контроль средств</h3>
+            <p>Каждое пожертвование направляется на конкретные программы с публичным учётом.</p>
+            <a href="reports.html#spending" class="btn btn--text">Как расходуются средства</a>
+          </article>
+          <article class="card card--direction">
+            <figure class="card__media">
+              <img src="images/trust-04.jpg" alt="Проверка и контроль обращений" width="400" height="250" loading="lazy">
+            </figure>
+            <h3>Проверка обращений</h3>
+            <p>Решения принимаются на основании объективной оценки, а не эмоций.</p>
+            <a href="#how-it-works" class="btn btn--text">Как работает фонд</a>
+          </article>
+          <article class="card card--direction">
+            <figure class="card__media">
+              <img src="images/trust-05.jpg" alt="Профессиональная команда фонда" width="400" height="250" loading="lazy">
+            </figure>
+            <h3>Профессиональная команда</h3>
+            <p><span class="placeholder-badge">[Будет добавлено после формирования команды]</span></p>
+            <a href="about.html#team" class="btn btn--text">Команда фонда</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="how-it-works">
+      <div class="container">
+        <header class="section-header section-header--center">
+          <span class="eyebrow">Процесс</span>
+          <h2>Как работает фонд</h2>
+          <p class="text-lead">Каждое обращение проходит проверку. Каждый проект — контроль и публичный отчёт.</p>
+        </header>
+        <div class="timeline">
+          <div class="timeline__step"><div class="timeline__dot timeline__dot--image"><img src="images/timeline-01.png" alt="Обращение" width="120" height="120" loading="lazy"></div><h4>Обращение</h4><p>Регистрация</p></div>
+          <div class="timeline__step"><div class="timeline__dot timeline__dot--image"><img src="images/timeline-02.png" alt="Проверка" width="120" height="120" loading="lazy"></div><h4>Проверка</h4><p>Сбор данных</p></div>
+          <div class="timeline__step"><div class="timeline__dot timeline__dot--image"><img src="images/timeline-03.png" alt="Оценка" width="120" height="120" loading="lazy"></div><h4>Оценка</h4><p>Эксперты</p></div>
+          <div class="timeline__step"><div class="timeline__dot timeline__dot--image"><img src="images/timeline-04.png" alt="Решение" width="120" height="120" loading="lazy"></div><h4>Решение</h4><p>Формат помощи</p></div>
+          <div class="timeline__step"><div class="timeline__dot timeline__dot--image"><img src="images/timeline-05.png" alt="Реализация" width="120" height="120" loading="lazy"></div><h4>Реализация</h4><p>Проект</p></div>
+          <div class="timeline__step"><div class="timeline__dot timeline__dot--image"><img src="images/timeline-06.png" alt="Контроль" width="120" height="120" loading="lazy"></div><h4>Контроль</h4><p>Результат</p></div>
+          <div class="timeline__step"><div class="timeline__dot timeline__dot--image"><img src="images/timeline-07.png" alt="Отчёт" width="120" height="120" loading="lazy"></div><h4>Отчёт</h4><p>Публикация</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--sand section--video" id="results">
+      <div class="section__media" aria-hidden="true">
+        <video class="section__video" autoplay muted loop playsinline preload="auto" poster="images/news-01.jpg">
+          <source src="videos/results-bg.mp4" type="video/mp4">
+        </video>
+        <div class="section__video-overlay"></div>
+      </div>
+      <div class="container">
+        <header class="section-header section-header--center">
+          <span class="eyebrow">Результаты</span>
+          <h2>Наши результаты</h2>
+          <p class="text-lead">Показатели фонда обновляются по мере реализации программ и публикации отчётов.</p>
+        </header>
+        <div class="counters" data-cms="results-stats">
+          <div class="counter">
+            <div class="counter__number" data-stat="animalsHelpedCount">1 860</div>
+            <div class="counter__label">Животных получили помощь</div>
+          </div>
+          <div class="counter">
+            <div class="counter__number" data-stat="projectsCompletedCount">74</div>
+            <div class="counter__label">Реализованных проектов</div>
+          </div>
+          <div class="counter">
+            <div class="counter__number" data-stat="eventsCount">96</div>
+            <div class="counter__label">Мероприятий</div>
+          </div>
+          <div class="counter">
+            <div class="counter__number" data-stat="volunteersCount">156</div>
+            <div class="counter__label">Волонтёров</div>
+          </div>
+          <div class="counter">
+            <div class="counter__number" data-stat="partnersCount">42</div>
+            <div class="counter__label">Партнёров</div>
+          </div>
+          <div class="counter">
+            <div class="counter__number" data-stat="regionsCount">9</div>
+            <div class="counter__label">Регионов</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. Проекты -->
+    <section class="section" id="projects">
+      <div class="container">
+        <header class="section-header section-header--row">
+          <div>
+            <span class="eyebrow">Проекты</span>
+            <h2>Наши проекты</h2>
+            <p class="text-lead">Долгосрочные программы с измеримым результатом и открытой отчётностью.</p>
+          </div>
+          <a href="projects.html" class="btn btn--secondary">Все проекты</a>
+        </header>
+        <input type="radio" name="filter" id="filter-all" checked hidden>
+        <input type="radio" name="filter" id="filter-animals" hidden>
+        <input type="radio" name="filter" id="filter-eco" hidden>
+        <div class="filters">
+          <label for="filter-all" class="filter-label">Все</label>
+          <label for="filter-animals" class="filter-label">Животные</label>
+          <label for="filter-eco" class="filter-label">Экология</label>
+        </div>
+        <div class="grid grid--3 projects-grid" data-cms="projects">
+          <article class="card project-card" data-category="animals">
+            <div class="project-card__image">
+              <img src="images/project-animals-01.jpg" alt="Собака и кот на лугу — помощь бездомным животным" width="600" height="600" loading="lazy">
+              <span class="project-card__badge">Подготовка</span>
+            </div>
+            <div class="project-card__body">
+              <div class="project-card__meta"><span>Животные</span><span>·</span><span>[Регион]</span></div>
+              <h3>Помощь бездомным животным</h3>
+              <p class="text-muted">Системная поддержка животных без владельцев.</p>
+              <a href="projects.html#homeless" class="btn btn--text">Подробнее</a>
+            </div>
+          </article>
+          <article class="card project-card" data-category="animals">
+            <div class="project-card__image">
+              <img src="images/project-vet.jpg" alt="Ветеринар осматривает кота — ветеринарная помощь" width="600" height="600" loading="lazy">
+              <span class="project-card__badge">В разработке</span>
+            </div>
+            <div class="project-card__body">
+              <div class="project-card__meta"><span>Животные</span><span>·</span><span>[Регион]</span></div>
+              <h3>Ветеринарная помощь</h3>
+              <p class="text-muted">Лечение и реабилитация животных в нужде.</p>
+              <a href="projects.html#treatment" class="btn btn--text">Подробнее</a>
+            </div>
+          </article>
+          <article class="card project-card" data-category="eco">
+            <div class="project-card__image">
+              <img src="images/project-trees.jpg" alt="Волонтёры сажают деревья — озеленение территорий" width="600" height="600" loading="lazy">
+              <span class="project-card__badge">Планируется</span>
+            </div>
+            <div class="project-card__body">
+              <div class="project-card__meta"><span>Экология</span><span>·</span><span>[Регион]</span></div>
+              <h3>Озеленение территорий</h3>
+              <p class="text-muted">Создание и восстановление зелёных зон на городских и природных территориях.</p>
+              <a href="projects.html#trees" class="btn btn--text">Подробнее</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7–9. Животные, экология, прозрачность -->
+    <section class="section section--milk" id="animals">
+      <div class="container split">
+        <div class="split__media">
+          <img src="images/section-animals.jpg" alt="Чёрная собака на берегу — забота о животных" width="800" height="600" loading="lazy">
+        </div>
+        <div class="split__content">
+          <span class="eyebrow">Животные</span>
+          <h2>Помощь животным</h2>
+          <p class="text-lead">Мы работаем системно: от экстренной помощи до поиска нового дома.</p>
+          <div class="grid grid--3" style="margin-top:1.5rem">
+            <article class="card"><h3>Бездомные животные</h3><p>Поддержка и содержание.</p></article>
+            <article class="card"><h3>Лечение</h3><p>Ветеринарная помощь.</p></article>
+            <article class="card"><h3>Поиск семьи</h3><p>Пристройство и кураторство.</p></article>
+          </div>
+          <a href="projects.html#animals" class="btn btn--primary">Подробнее о программах</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--video" id="ecology">
+      <div class="section__media" aria-hidden="true">
+        <video class="section__video" autoplay muted loop playsinline preload="auto" poster="images/news-01.jpg">
+          <source src="videos/ecology-bg.mp4" type="video/mp4">
+        </video>
+        <div class="section__video-overlay"></div>
+      </div>
+      <div class="container">
+        <header class="section-header section-header--center">
+          <span class="eyebrow">Экология</span>
+          <h2>Экологические программы</h2>
+          <p class="text-lead">Сохранение природы через конкретные действия и просвещение.</p>
+        </header>
+        <div class="grid grid--4">
+          <article class="card"><h3>Посадка деревьев</h3><p>Восстановление лесных массивов.</p><a href="projects.html#trees" class="btn btn--text">Подробнее</a></article>
+          <article class="card"><h3>Очистка территорий</h3><p>Уборка природных зон.</p><a href="projects.html#cleanup" class="btn btn--text">Подробнее</a></article>
+          <article class="card"><h3>Экопросвещение</h3><p>Образовательные программы.</p><a href="projects.html#education" class="btn btn--text">Подробнее</a></article>
+          <article class="card"><h3>Будущие проекты</h3><p><span class="placeholder-badge">[Будет опубликовано после запуска]</span></p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--gray" id="transparency" data-cms="finances">
+      <div class="container">
+        <header class="section-header section-header--center">
+          <span class="eyebrow">Прозрачность</span>
+          <h2>Как расходуются пожертвования</h2>
+          <p class="text-lead" data-cms="spending-intro">Загрузка данных…</p>
+        </header>
+        <div class="donation-chart" data-cms="spending-chart">
+          <div class="donut">
+            <svg viewBox="0 0 100 100"><circle cx="50" cy="50" r="40" fill="none" stroke="#f4f5f4" stroke-width="12"/></svg>
+            <div class="donut__center"><strong>—</strong><span>данные готовятся</span></div>
+          </div>
+          <div class="donation-legend">
+            <a href="reports.html#spending" class="btn btn--primary" data-cms="spending-cta">Финансовая отчётность</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 10. Как помочь -->
+    <section class="section section--video" id="help">
+      <div class="section__media" aria-hidden="true">
+        <video class="section__video" autoplay muted loop playsinline preload="auto" poster="images/news-01.jpg">
+          <source src="videos/help-bg.mp4" type="video/mp4">
+        </video>
+        <div class="section__video-overlay"></div>
+      </div>
+      <div class="container">
+        <header class="section-header section-header--center">
+          <span class="eyebrow">Участие</span>
+          <h2>Как можно помочь</h2>
+          <p class="text-lead">Выберите формат участия, который вам подходит.</p>
+        </header>
+        <div class="help-grid">
+          <a href="donate.html" class="help-card"><div class="help-card__icon help-card__icon--image"><img src="images/help-01.png" alt="Разовое пожертвование" width="240" height="240" loading="lazy"></div><h3>Разовое пожертвование</h3><p class="text-muted">Поддержите конкретную программу.</p></a>
+          <a href="donate.html#regular" class="help-card"><div class="help-card__icon help-card__icon--image"><img src="images/help-02.png" alt="Регулярная помощь" width="240" height="240" loading="lazy"></div><h3>Регулярная помощь</h3><p class="text-muted">Станьте постоянным благотворителем.</p></a>
+          <a href="volunteer.html" class="help-card"><div class="help-card__icon help-card__icon--image"><img src="images/help-03.png" alt="Стать волонтёром" width="240" height="240" loading="lazy"></div><h3>Стать волонтёром</h3><p class="text-muted">Участвуйте в проектах и мероприятиях.</p></a>
+          <a href="partners.html" class="help-card"><div class="help-card__icon help-card__icon--image"><img src="images/help-04.png" alt="Стать партнёром" width="240" height="240" loading="lazy"></div><h3>Стать партнёром</h3><p class="text-muted">Корпоративное и профессиональное сотрудничество.</p></a>
+          <a href="contacts.html#animal" class="help-card"><div class="help-card__icon help-card__icon--image"><img src="images/help-05.png" alt="Сообщить о животном" width="240" height="240" loading="lazy"></div><h3>Сообщить о животном</h3><p class="text-muted">Оставьте обращение — мы свяжемся с вами.</p></a>
+          <a href="donate.html#curator" class="help-card"><div class="help-card__icon help-card__icon--image"><img src="images/help-06.png" alt="Стать куратором" width="240" height="240" loading="lazy"></div><h3>Стать куратором</h3><p class="text-muted">Сопровождайте животное на пути к новому дому.</p></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 11–12. Волонтёрство и корпоративное сотрудничество -->
+    <section class="section section--milk" id="volunteer">
+      <div class="container split split--reverse">
+        <div class="split__media">
+          <img src="images/section-volunteer.jpg" alt="Команда — единство и совместная работа" width="800" height="600" loading="lazy">
+        </div>
+        <div class="split__content">
+          <span class="eyebrow">Волонтёрство</span>
+          <h2>Присоединяйтесь к команде</h2>
+          <p class="text-lead">Волонтёры — важная часть нашей системы. Участвуйте в проектах, мероприятиях и программах фонда.</p>
+          <p class="text-muted"><span class="placeholder-badge">[Истории волонтёров будут опубликованы после запуска программ]</span></p>
+          <a href="volunteer.html" class="btn btn--primary">Заполнить анкету</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--video" id="corporate">
+      <div class="section__media" aria-hidden="true">
+        <video class="section__video" autoplay muted loop playsinline preload="auto" poster="images/news-01.jpg">
+          <source src="videos/partners-bg.mp4" type="video/mp4">
+        </video>
+        <div class="section__video-overlay"></div>
+      </div>
+      <div class="container">
+        <div class="split__content corporate__content">
+          <span class="eyebrow">Партнёрство</span>
+          <h2>Корпоративное сотрудничество</h2>
+          <p class="text-lead">Объединяем усилия бизнеса, общества и специалистов для устойчивых изменений.</p>
+          <p>Мы предлагаем прозрачные форматы сотрудничества: корпоративная благотворительность, волонтёрство сотрудников, информационное и профессиональное партнёрство.</p>
+          <a href="partners.html" class="btn btn--primary">Стать партнёром</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 13. Новости -->
+    <section class="section section--sand" id="news">
+      <div class="container">
+        <header class="section-header section-header--row">
+          <div>
+            <span class="eyebrow">Новости</span>
+            <h2>Последние публикации</h2>
+          </div>
+          <a href="news.html" class="btn btn--secondary">Все новости</a>
+        </header>
+        <div class="grid grid--3" data-cms="news">
+          <article class="card news-card">
+            <img src="images/news-01.jpg" alt="Чёрная собака на пляже — запуск фонда «Дом для всех»" width="600" height="400" loading="lazy">
+            <div class="news-card__body">
+              <div class="news-card__meta"><span class="news-card__tag">Фонд</span><span>·</span><span>[Дата]</span></div>
+              <h3>Запуск благотворительного фонда «Дом для всех»</h3>
+              <p class="text-muted">[Будет опубликовано после регистрации фонда]</p>
+              <a href="news.html" class="btn btn--text">Читать</a>
+            </div>
+          </article>
+          <article class="card news-card">
+            <img src="images/news-02.jpg" alt="Чайки в небе — экологические программы" width="600" height="400" loading="lazy">
+            <div class="news-card__body">
+              <div class="news-card__meta"><span class="news-card__tag">Экология</span><span>·</span><span>[Дата]</span></div>
+              <h3>Экологические программы фонда</h3>
+              <p class="text-muted">[Будет опубликовано после запуска проекта]</p>
+              <a href="news.html" class="btn btn--text">Читать</a>
+            </div>
+          </article>
+          <article class="card news-card">
+            <img src="images/news-03.jpg" alt="Волонтёры на благотворительной акции" width="600" height="400" loading="lazy">
+            <div class="news-card__body">
+              <div class="news-card__meta"><span class="news-card__tag">Волонтёры</span><span>·</span><span>[Дата]</span></div>
+              <h3>Волонтёрские программы</h3>
+              <p class="text-muted">[Будет опубликовано после формирования программ]</p>
+              <a href="news.html" class="btn btn--text">Читать</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 14. Фото и видео -->
+    <section class="section" id="gallery">
+      <div class="container">
+        <header class="section-header section-header--center">
+          <span class="eyebrow">Медиа</span>
+          <h2>Фото и видео</h2>
+          <p class="text-lead">Визуальные материалы проектов и мероприятий.</p>
+        </header>
+        <div class="gallery" data-cms="gallery">
+          <div class="gallery__item gallery__item--wide"><img src="images/gallery-01.jpg" alt="Шиншилла — помощь мелким животным" width="800" height="400" loading="lazy"></div>
+          <div class="gallery__item"><img src="images/gallery-02.jpg" alt="Старый дуб в поле — экологические программы" width="400" height="400" loading="lazy"></div>
+          <div class="gallery__item gallery__item--tall"><img src="images/gallery-03.jpg" alt="Горная река в тумане — природа и экология" width="400" height="800" loading="lazy"></div>
+          <div class="gallery__item"><img src="images/gallery-04.jpg" alt="Играющий котёнок — забота о животных" width="400" height="400" loading="lazy"></div>
+          <div class="gallery__item"><img src="images/gallery-05.jpg" alt="Зелёные листья на солнце — защита природы" width="400" height="400" loading="lazy"></div>
+        </div>
+        <p class="text-muted" style="text-align:center;margin-top:1.5rem;font-size:0.875rem;font-style:italic">[Галерея будет дополнена после проведения мероприятий] <a href="gallery.html" class="btn btn--text" style="display:inline-block;margin-top:0.5rem">Смотреть всю галерею</a></p>
+      </div>
+    </section>
+
+    <!-- 15–16. Партнёры и благодарности -->
+    <section class="section section--milk" id="partners">
+      <div class="container">
+        <header class="section-header section-header--center">
+          <span class="eyebrow">Партнёры</span>
+          <h2>Наши партнёры</h2>
+          <p class="text-lead">Организации и компании, которые помогают нам защищать животных и природу.</p>
+        </header>
+        <div class="partners" data-cms="partners">
+          <div class="partner-logo">
+            <img src="images/partners/partner-vet-center.svg" alt="" class="partner-logo__img" width="160" height="64" loading="lazy" aria-hidden="true">
+            <span class="partner-logo__name">Южный ветеринарный центр</span>
+            <span class="partner-logo__type">Ветеринарная помощь</span>
+          </div>
+          <div class="partner-logo">
+            <img src="images/partners/partner-ecosad.svg" alt="" class="partner-logo__img" width="160" height="64" loading="lazy" aria-hidden="true">
+            <span class="partner-logo__name">ЭкоСад</span>
+            <span class="partner-logo__type">Озеленение территорий</span>
+          </div>
+          <div class="partner-logo">
+            <img src="images/partners/partner-green-coast.svg" alt="" class="partner-logo__img" width="160" height="64" loading="lazy" aria-hidden="true">
+            <span class="partner-logo__name">АНО «Зелёный берег»</span>
+            <span class="partner-logo__type">Экологические акции</span>
+          </div>
+          <div class="partner-logo">
+            <img src="images/partners/partner-rostagro.svg" alt="" class="partner-logo__img" width="160" height="64" loading="lazy" aria-hidden="true">
+            <span class="partner-logo__name">РостАгро</span>
+            <span class="partner-logo__type">Корпоративная поддержка</span>
+          </div>
+          <div class="partner-logo">
+            <img src="images/partners/partner-vet-pharmacy.svg" alt="" class="partner-logo__img" width="160" height="64" loading="lazy" aria-hidden="true">
+            <span class="partner-logo__name">Городская ветаптека №12</span>
+            <span class="partner-logo__type">Медикаменты для приютов</span>
+          </div>
+          <div class="partner-logo">
+            <img src="images/partners/partner-zoo.svg" alt="" class="partner-logo__img" width="160" height="64" loading="lazy" aria-hidden="true">
+            <span class="partner-logo__name">Краснодарский зоопарк</span>
+            <span class="partner-logo__type">Просветительские программы</span>
+          </div>
+          <div class="partner-logo">
+            <img src="images/partners/partner-media.svg" alt="" class="partner-logo__img" width="160" height="64" loading="lazy" aria-hidden="true">
+            <span class="partner-logo__name">МедиаГрупп Юг</span>
+            <span class="partner-logo__type">Информационное партнёрство</span>
+          </div>
+          <div class="partner-logo">
+            <img src="images/partners/partner-stroy.svg" alt="" class="partner-logo__img" width="160" height="64" loading="lazy" aria-hidden="true">
+            <span class="partner-logo__name">СтройКомфорт</span>
+            <span class="partner-logo__type">Корпоративное волонтёрство</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="testimonials">
+      <div class="container">
+        <header class="section-header section-header--center">
+          <span class="eyebrow">Отзывы</span>
+          <h2>Благодарности и отзывы</h2>
+        </header>
+        <div class="grid grid--3">
+          <blockquote class="testimonial">
+            <p class="testimonial__quote">«Благодаря фонду мы смогли организовать лечение и пристройство более двадцати бездомных собак. Всё прозрачно: отчёты, фото, контакты кураторов. Чувствуется, что здесь действительно работают для животных, а не для галочки».</p>
+            <footer class="testimonial__author">Елена Соколова</footer>
+            <div class="testimonial__role">Руководитель приюта «Верный друг», Краснодар</div>
+          </blockquote>
+          <blockquote class="testimonial">
+            <p class="testimonial__quote">«Участвовали в акции по посадке деревьев и уборке берега реки. Команда фонда всё объяснила, обеспечила инвентарём и помогла вовлечь школьников. Отличный пример того, как экологию можно делать понятной и живой».</p>
+            <footer class="testimonial__author">Андрей Мельников</footer>
+            <div class="testimonial__role">Волонтёр, экологические программы</div>
+          </blockquote>
+          <blockquote class="testimonial">
+            <p class="testimonial__quote">«Наш приют получил корм, медикаменты и помощь ветеринара в рамках программы фонда. Особенно ценим открытую отчётность — мы всегда видим, куда направлены средства и какой результат получен».</p>
+            <footer class="testimonial__author">Мария Кузнецова</footer>
+            <div class="testimonial__role">Директор ГБУ «Центр защиты животных», Ростовская область</div>
+          </blockquote>
+        </div>
+      </div>
+    </section>
+
+    <!-- 17. FAQ -->
+    <section class="section section--gray" id="faq">
+      <div class="container">
+        <header class="section-header section-header--center">
+          <span class="eyebrow">FAQ</span>
+          <h2>Часто задаваемые вопросы</h2>
+        </header>
+        <div class="faq">
+          <details><summary>Можно ли доверять фонду?</summary><div class="faq__answer">Мы публикуем отчёты, документы и информацию о принятии решений. Прозрачность — одна из наших ключевых ценностей.</div></details>
+          <details><summary>Куда идут пожертвования?</summary><div class="faq__answer">Средства направляются на программы помощи животным и экологические проекты. Структура расходов будет опубликована в разделе «Отчёты».</div></details>
+          <details><summary>Как стать волонтёром?</summary><div class="faq__answer">Заполните анкету на странице «Волонтёрство». Мы свяжемся с вами и расскажем о доступных направлениях.</div></details>
+          <details><summary>Как сообщить о найденном животном?</summary><div class="faq__answer">Используйте форму «Сообщить о животном» в разделе «Контакты». Укажите место, описание и контактные данные.</div></details>
+          <details><summary>Как стать партнёром фонда?</summary><div class="faq__answer">Оставьте заявку на странице «Партнёрство». Мы обсудим формат сотрудничества и подготовим предложение.</div></details>
+          <details><summary>Есть ли возрастные ограничения для волонтёров?</summary><div class="faq__answer">Участие возможно с 18 лет. Для несовершеннолетних — с согласия родителей и в сопровождении взрослых.</div></details>
+          <details><summary>Можно ли помогать дистанционно?</summary><div class="faq__answer">Да, часть задач можно выполнять удалённо: информационная поддержка, дизайн, переводы и другие направления.</div></details>
+          <details><summary>Как проверяются обращения?</summary><div class="faq__answer">Каждое обращение проходит первичную проверку, сбор информации и оценку специалистами перед принятием решения.</div></details>
+          <details><summary>Где найти документы фонда?</summary><div class="faq__answer">Устав, отчёты и другие документы размещены в разделе «Отчёты» и в футере сайта.</div></details>
+          <details><summary>Как подписаться на новости?</summary><div class="faq__answer">Используйте форму подписки в футере сайта. Мы отправляем только актуальные новости и отчёты.</div></details>
+        </div>
+      </div>
+    </section>
+
+    <!-- 18. Финальный CTA -->
+    <section class="section" id="cta-final">
+      <div class="container">
+        <div class="cta-final">
+          <div class="cta-final__bg"><img src="https://images.unsplash.com/photo-1501854140801-50d01698950b?w=1200&q=80" alt="Природа" width="1200" height="600"></div>
+          <div class="cta-final__overlay"></div>
+          <div class="cta-final__content">
+            <h2>Поддержите системную помощь животным и природе</h2>
+            <p class="text-lead">Каждый вклад становится частью организованной, прозрачной и долгосрочной работы.</p>
+            <div class="cta-final__actions">
+              <a href="donate.html" class="btn btn--white btn--lg">Сделать пожертвование</a>
+              <a href="volunteer.html" class="btn btn--outline-light btn--lg">Стать волонтёром</a>
+              <a href="contacts.html#animal" class="btn btn--outline-light btn--lg">Сообщить о животном</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- О фонде (превью) -->
+    <section class="section" id="about-preview">
+      <div class="container container--narrow" style="text-align:center">
+        <span class="eyebrow">О фонде</span>
+        <h2>Мы строим систему устойчивой помощи</h2>
+        <p class="text-lead" style="margin-inline:auto">Создать систему, которая объединяет людей, организации, волонтёров, специалистов и партнёров для помощи животным, сохранения окружающей среды и развития экологической культуры.</p>
+        <a href="about.html" class="btn btn--primary" style="margin-top:1.5rem">Узнать больше о фонде</a>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- 19. Футер -->
+  <footer class="footer" id="footer">
+    <div class="container">
+      <div class="footer__top">
+                                <div class="footer__col-brand">
+          <div class="footer__brand">
+            <a href="index.html" class="logo logo--fund logo--footer" aria-label="Благотворительный фонд «Дом для всех» — на главную">
+              <span class="logo__wrap">
+                <img src="images/logo.png" alt="Логотип благотворительного фонда «Дом для всех»" class="logo__img" width="560" height="200">
+              </span>
+              <span class="logo__badge">Благотворительный фонд</span>
+            </a>
+            <p class="footer__desc">Благотворительный фонд помощи животным и защиты окружающей среды. Системная помощь, прозрачность и открытая отчётность.</p>
+          </div>
+          <div class="footer__subscribe">
+            <div class="footer__title">Подписка на новости</div>
+            <form action="#" method="post"><input type="email" placeholder="Ваш e-mail" required aria-label="E-mail для подписки"><button type="submit" class="btn btn--primary btn--sm">Подписаться</button></form>
+          </div>
+        </div>
+        <div><div class="footer__title">О фонде</div><nav class="footer__links"><a href="about.html">История</a><a href="about.html#mission">Миссия</a><a href="about.html#team">Команда</a><a href="about.html#board">Попечительский совет</a></nav></div>
+        <div><div class="footer__title">Проекты</div><nav class="footer__links"><a href="projects.html#animals">Защита животных</a><a href="projects.html#ecology">Экология</a><a href="projects.html#trees">Посадка деревьев</a><a href="gallery.html">Галерея</a></nav></div>
+        <div><div class="footer__title">Помочь</div><nav class="footer__links"><a href="donate.html">Пожертвование</a><a href="volunteer.html">Волонтёрство</a><a href="partners.html">Партнёрство</a><a href="contacts.html#animal">Сообщить о животном</a></nav></div>
+        <div>
+          <div class="footer__title">Контакты</div>
+          <nav class="footer__links">
+            <a href="mailto:info@domdlyavseh.ru">info@domdlyavseh.ru</a>
+            <a href="tel:+70000000000">+7 (000) 000-00-00</a>
+            <span>[Адрес будет добавлен после регистрации]</span>
+          </nav>
+          <a href="donate.html" class="btn btn--primary btn--sm" style="margin-top:1rem">Помочь фонду</a>
+        </div>
+      </div>
+      <div class="footer__laws">
+        <p class="footer__laws-heading">Деятельность фонда осуществляется в соответствии с законодательством Российской Федерации:</p>
+        <nav class="footer__laws-list" aria-label="Законодательство Российской Федерации">
+          <a href="https://www.consultant.ru/document/cons_doc_LAW_8589/" target="_blank" rel="noopener noreferrer">Федеральный закон № 135-ФЗ «О благотворительной деятельности и добровольчестве (волонтёрстве)»</a>
+          <a href="https://www.consultant.ru/document/cons_doc_LAW_8824/" target="_blank" rel="noopener noreferrer">Федеральный закон № 11-ФЗ «О некоммерческих организациях»</a>
+          <a href="https://www.consultant.ru/document/cons_doc_LAW_10187/" target="_blank" rel="noopener noreferrer">Федеральный закон № 7-ФЗ «Об охране окружающей среды»</a>
+          <a href="https://www.consultant.ru/document/cons_doc_LAW_298882/" target="_blank" rel="noopener noreferrer">Федеральный закон № 498-ФЗ «Об ответственном обращении с животными»</a>
+          <a href="https://www.consultant.ru/document/cons_doc_LAW_61801/" target="_blank" rel="noopener noreferrer">Федеральный закон № 152-ФЗ «О персональных данных»</a>
+        </nav>
+      </div>
+      
+      <div class="footer__admin" id="footer-admin-panel">
+        <div class="footer__admin-head">
+          <h3 class="footer__admin-title">Панель администратора</h3>
+          <a href="http://localhost:3000/admin/" class="footer__admin-btn">Войти в CMS</a>
+        </div>
+        <div class="footer__admin-grid" id="footer-admin-stats" aria-live="polite">
+          <div class="footer__admin-stat is-loading">Загрузка данных…</div>
+        </div>
+        <p class="footer__admin-note" id="footer-admin-note" hidden>Для входа запустите сервер: npm start, затем откройте сайт через localhost.</p>
+      </div>
+      <div class="footer__bottom">
+        <span>© 2026 БФ «Дом для всех». Все права защищены.</span>
+        <nav class="footer__legal" aria-label="Юридическая информация">
+          <a href="privacy.html">Политика конфиденциальности</a>
+          <a href="cookies.html">Cookie</a>
+          <a href="consent.html">Согласие на обработку данных</a>
+          <a href="terms.html">Пользовательское соглашение</a>
+        </nav>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    window.addEventListener('scroll', function() {
+      document.getElementById('header').classList.toggle('is-scrolled', window.scrollY > 20);
+    });
+  </script>
+  <!-- Cookie Banner -->
+  <aside class="cookie-banner" id="cookie-banner" role="dialog" aria-label="Уведомление о cookie" aria-live="polite" hidden>
+    <p>Мы используем cookie для улучшения работы сайта. Продолжая использование, вы соглашаетесь с <a href="cookies.html">политикой cookie</a>.</p>
+    <div class="cookie-banner__actions">
+      <button type="button" class="btn btn--primary btn--sm" id="cookie-banner-accept">Принять</button>
+      <a href="cookies.html" class="btn btn--secondary btn--sm">Подробнее</a>
+    </div>
+  </aside>
+  <script src="js/cookie-banner.js"></script>
+  <script src="js/cms-bridge.js" defer></script>
+  <script src="js/footer-admin.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 64" role="img" aria-label="РостАгро">
+  <rect width="160" height="64" rx="12" fill="#faf6ee"/>
+  <circle cx="32" cy="32" r="18" fill="#c49a2a"/>
+  <path d="M32 16c-2 8-8 12-8 18 0 4.4 3.6 8 8 8s8-3.6 8-8c0-6-6-10-8-18z" fill="#f0d878"/>
+  <rect x="30" y="38" width="4" height="10" fill="#8b6914"/>
+  <text x="58" y="30" font-family="Arial,sans-serif" font-size="13" font-weight="700" fill="#7a6342">РостАгро</text>
+  <text x="58" y="44" font-family="Arial,sans-serif" font-size="9" fill="#9a8260">ПОДДЕРЖКА</text>
+</svg>
